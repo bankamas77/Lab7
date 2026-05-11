@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkedListApp", "LinkedListApp\LinkedListApp.csproj", "{9DD7D81B-9818-FF62-269D-7C57290AB68F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkedListLib", "LinkedListLib\LinkedListLib.csproj", "{8AF23AAB-0CF3-619A-0DA5-CFE079E2B9E2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9DD7D81B-9818-FF62-269D-7C57290AB68F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9DD7D81B-9818-FF62-269D-7C57290AB68F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9DD7D81B-9818-FF62-269D-7C57290AB68F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9DD7D81B-9818-FF62-269D-7C57290AB68F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8AF23AAB-0CF3-619A-0DA5-CFE079E2B9E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8AF23AAB-0CF3-619A-0DA5-CFE079E2B9E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8AF23AAB-0CF3-619A-0DA5-CFE079E2B9E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8AF23AAB-0CF3-619A-0DA5-CFE079E2B9E2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A2A968BE-A80F-4F04-85B9-CDF2EB2586B1}
+	EndGlobalSection
+EndGlobal
